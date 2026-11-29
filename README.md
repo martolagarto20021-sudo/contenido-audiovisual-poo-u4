@@ -18,8 +18,8 @@ Proyecto de contenido audiovisual enfocado en mejorar el sistema de contenido au
 
 1. **Clonar el repositorio:**
    Abre una terminal en la carpeta donde quieras guardar el proyecto y ejecuta:
-   ``bash
-   git clone [https://github.com/martolagarto2021-sudo/contenido-audiovisual-poo-u4.git](https://github.com/martolagarto2021-sudo/contenido-audiovisual-poo-u4.git)
+   bash
+   ``git clone [https://github.com/martolagarto2021-sudo/contenido-audiovisual-poo-u4.git](https://github.com/martolagarto2021-sudo/contenido-audiovisual-poo-u4.git)
    cd contenido-audiovisual-poo-u4``
    
    El programa se ejecuta desde la clase `Main`, ubicada en **`src/controlador/Main.java`**. Ahí está el método `main` que prepara el repositorio CSV (`data/contenidos.csv`), la vista de consola y el controlador para arrancar el menú.
