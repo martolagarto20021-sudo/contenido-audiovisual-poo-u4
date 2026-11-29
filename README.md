@@ -1,6 +1,6 @@
-# Sistema de Contenido Audiovisual - Unidad 4 (POO)
+# Sistema de contenido audiovisual 
 
-Proyecto de la Unidad 4 de Programación Orientada a Objetos enfocado en mejorar el sistema de contenido audiovisual mediante código limpio, refactorización, principios SOLID, arquitectura MVC, persistencia de datos en CSV y pruebas unitarias con JUnit 5.
+Proyecto de contenido audiovisual enfocado en mejorar el sistema de contenido audiovisual mediante código limpio, refactorización, principios SOLID, arquitectura MVC, persistencia de datos en CSV y pruebas unitarias con JUnit 5.
 
 ## Cambios y mejoras realizados
 
