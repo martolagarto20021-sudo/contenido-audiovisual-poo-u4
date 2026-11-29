@@ -5,9 +5,13 @@ Proyecto de contenido audiovisual enfocado en mejorar el sistema de contenido au
 ## Cambios y mejoras realizados
 
 - **Persistencia en CSV:** Se implementó la lectura y escritura de datos en `data/contenidos.csv` para `Pelicula`, `SerieTV` y `Documental` (junto con `Actor`, `Temporada` e `Investigador`). `SerializadorCsv` se encarga de convertir los objetos a líneas CSV y viceversa, mientras que `RepositorioContenidoCSV` gestiona el archivo y controla escenarios de error como archivos faltantes, vacíos o líneas mal formadas.
+  
 - **Código limpio y refactorización:** Se mejoraron los nombres de clases, métodos y variables, se dividieron métodos extensos en partes más pequeñas y puntuales, se eliminó lógica duplicada y se incorporaron validaciones para evitar datos inválidos.
+  
 - **Principios SOLID:** Se separaron responsabilidades por clase (SRP), se dejó el sistema abierto a extensión sin alterar lo ya implementado (OCP), se mantuvo la sustitución con `ContenidoAudiovisual`, se crearon interfaces pequeñas y específicas como `RepositorioContenido` y `FormateadorContenido` (ISP) y se aplicó inyección de dependencias en el controlador (DIP).
+  
 - **Arquitectura MVC:** El proyecto quedó dividido entre el modelo (`src/modelo`), la vista por consola (`src/vista/ConsolaVista.java`) y el controlador (`src/controlador/ContenidoController.java` y `src/controlador/Main.java`).
+  
 - **Pruebas unitarias con JUnit 5:** En `test/modelo` (`EntidadesTest`, `SerializadorCsvTest` y `RepositorioContenidoCSVTest`) se añadieron pruebas para verificar casos normales, valores límite y manejo de excepciones.
 
 ## Cómo clonar y ejecutar el proyecto
